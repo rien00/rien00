@@ -19,4 +19,4 @@
 | **[Cking](https://github.com/URECA-Cking/Cking-BE)** | 이벤트 응모 | `BE·FE` | 응모·마감, 잔액 정합성, 추천 API |
 | **[PetCoupon](https://github.com/PetCare-Platform/petcoupon-backend)** | 선착순 쿠폰 | `BE` | 멱등성 처리, 2만 명 초과 발급 0건 |
 | **[LLM Benchmark](https://github.com/URECA-Cking/Cking-LLM-Benchmark)** | 추천 실험 | `ML` | 임베딩 비교, 추천 방식 선정 |
-| **강원Way** | 졸업작품 | `ML` | SBERT + XGBoost 추천 모델 |
+| **[강원Way](https://github.com/rien00/gangwon-way-recommender)** | 졸업작품 | `ML` | SBERT + XGBoost 추천 모델 |
