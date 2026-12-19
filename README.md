@@ -1,6 +1,6 @@
 ## 이성집 · Backend Developer
 
-Spring과 Redis로 동시성·정합성 문제를 주로 다룹니다.
+요청이 몰려도 데이터가 어긋나지 않는 시스템을 만듭니다.
 
 <br>
 
